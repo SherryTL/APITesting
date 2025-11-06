@@ -1,0 +1,16 @@
+{
+  "valid_subscriptions": [
+    {"instrument": "BTC_USDT", "depth": 5},
+    {"instrument": "ETH_USDT", "depth": 10},
+    {"instrument": "ADA_USDT", "depth": 20}
+  ],
+  "invalid_subscriptions": [
+    {"instrument": "INVALID_PAIR", "depth": 10},
+    {"instrument": "BTC_USDT", "depth": 0},
+    {"instrument": "", "depth": 10}
+  ],
+  "stress_test": {
+    "duration": 300,
+    "expected_min_updates": 50
+  }
+}

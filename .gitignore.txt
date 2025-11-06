@@ -1,0 +1,20 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment (if you use one)
+venv/
+env/
+.env
+.venv
+
+# Test logs/reports
+behave-report/
+*.log
+
+# IDE files (optional, for PyCharm/VS Code)
+.idea/
+.vscode/
+*.swp
+*.swo

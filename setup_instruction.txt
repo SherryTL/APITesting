@@ -1,0 +1,6 @@
+
+Run below command to install dependencies in parcharm terminal(per requirements.txt):
+pip install -r requirements.txt
+
+
+

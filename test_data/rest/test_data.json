@@ -1,0 +1,10 @@
+{
+  "valid_instruments": ["BTC_USDT", "ETH_USDT", "ADA_USDT"],
+  "invalid_instruments": ["INVALID_PAIR", "BTC_XXX", ""],
+  "valid_timeframes": ["1m", "5m", "15m", "1h", "4h", "1d"],
+  "invalid_timeframes": ["1s", "2m", "3h", "invalid", ""],
+  "test_timestamps": {
+    "start_2021": 1609459200000,
+    "end_2021": 1609545600000
+  }
+}
